@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F7F9FC"
+    tools:context=".TopUpSanguActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="32dp"
+        android:layout_marginTop="10dp">
+
+        <ImageView
+            android:id="@+id/btnBackTopUp"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
+            android:contentDescription="Kembali"
+            android:src="@android:drawable/ic_menu_revert"
+            android:padding="10dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Top Up Saldo Sangu"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginStart="12dp"
+            android:textColor="#1A1A1A" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pilih Nama Santri"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#555555"
+        android:layout_marginBottom="8dp" />
+
+    <Spinner
+        android:id="@+id/spnSantriTopUp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@android:drawable/btn_dropdown"
+        android:spinnerMode="dropdown"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nominal Top Up (Rp)"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#555555"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etNominalTopUp"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:hint="Masukkan nominal (Contoh: 20000)"
+        android:inputType="number"
+        android:paddingHorizontal="16dp"
+        android:background="@android:drawable/editbox_background_normal"
+        android:textColor="#1A1A1A"
+        android:textSize="16sp"
+        android:layout_marginBottom="40dp"
+        android:importantForAutofill="no" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSimpanTopUp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="SIMPAN TRANSAKSI"
+        android:textColor="#FFFFFF"
+        android:background="@color/black"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+</LinearLayout>
